@@ -12,6 +12,7 @@
 #include "LoginDatabase.h"
 #include "DatabaseWorkerPool.h"
 #include "MySQLConnection.h"
+#include "DatabaseEnv.h"
 
 class PremiumCommands : public CommandScript
 {
